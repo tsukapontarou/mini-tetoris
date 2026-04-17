@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    >
+    <title>Mini Tetris</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Mini Tetris</h1>
+        <div class="app__meta">
+          <p class="app__score">Score: <span id="score">0</span></p>
+          <p class="app__status" id="status">Loading...</p>
+        </div>
+      </header>
+
+      <section class="game-shell" aria-label="Game area">
+        <canvas id="game" width="300" height="600" aria-label="Tetris board"></canvas>
+        <div class="touch-controls" aria-label="Touch controls">
+          <button type="button" class="control-button" data-action="left">
+            左
+          </button>
+          <button type="button" class="control-button" data-action="rotate">
+            回転
+          </button>
+          <button type="button" class="control-button" data-action="right">
+            右
+          </button>
+          <button type="button" class="control-button" data-action="soft-drop">
+            落下
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
